@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Challenge Web Programming</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Challenge_NIM_Lengkap_Anda</h1>
+
+    <div class="container">
+        <header class="banner">
+            <img src="banner_image.png" alt="Web Development Banner">
+        </header>
+
+        <nav class="navbar">
+            <a href="#">HOME</a>
+            <a href="#">ABOUT</a>
+            <a href="#">PRODUCTS</a>
+            <a href="#">CONTACT</a>
+        </nav>
+
+        <main class="main-content">
+            <section class="biodata">
+                <h3>Biodata</h3>
+                <img src="snowman.png" alt="Snowman" class="profile-img">
+                <p><strong>Hello, My name is Snowman</strong></p>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+            </section>
+
+            <section class="experience">
+                <h3>Pengalaman Kerja</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Tahun</th>
+                            <th>Pekerjaan</th>
+                            <th>Posisi/Jabatan</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>2014</td>
+                            <td>Astra International</td>
+                            <td>Digital Marketer</td>
+                        </tr>
+                        <tr>
+                            <td>2016</td>
+                            <td>Google Asia-Pasific HQ</td>
+                            <td>Public Relations</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <p>Copyright Challenge Pemrograman Web</p>
+        </footer>
+    </div>
+
+</body>
+</html>
+/* Reset Dasar */
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    background-color: #f4f4f4;
+}
+
+h1 {
+    text-align: center;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    border: 1px solid #ccc;
+    background-color: #fff;
+}
+
+/* Banner */
+.banner img {
+    width: 100%;
+    display: block;
+}
+
+/* Navbar menggunakan Flexbox */
+.navbar {
+    background-color: #a9a9a9;
+    display: flex;
+    justify-content: flex-end; /* Memindahkan menu ke kanan */
+    padding: 10px 20px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* Layout Utama menggunakan Flexbox */
+.main-content {
+    display: flex; /* Mengaktifkan flexbox untuk kolom */
+    min-height: 400px;
+}
+
+/* Kolom Kiri (Biodata) */
+.biodata {
+    flex: 1; /* Mengambil 1 bagian */
+    background-color: #a8d5d5;
+    padding: 20px;
+}
+
+.profile-img {
+    width: 150px;
+    height: auto;
+    display: block;
+    margin-bottom: 15px;
+}
+
+/* Kolom Kanan (Pengalaman) */
+.experience {
+    flex: 2; /* Mengambil 2 bagian (lebih lebar) */
+    background-color: #ffffff;
+    padding: 20px;
+}
+
+/* Tabel */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+table th {
+    background-color: #a8d5d5;
+    text-align: left;
+    padding: 8px;
+    border: 1px solid #ddd;
+}
+
+table td {
+    padding: 8px;
+    border: 1px solid #ddd;
+    background-color: #e0f2f2;
+}
+
+/* Footer */
+.footer {
+    background-color: #a9a9a9;
+    text-align: center;
+    padding: 10px;
+    font-size: 12px;
+    color: #333;
+}
